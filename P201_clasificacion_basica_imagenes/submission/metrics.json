@@ -1,0 +1,7 @@
+{
+  "dataset": "scikit-learn load_digits (8x8 handwritten images)",
+  "train_size": 1437,
+  "test_size": 360,
+  "accuracy": 0.9805555555555555,
+  "f1_macro": 0.9805015284652674
+}
